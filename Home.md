@@ -16,7 +16,7 @@ This section describes the main components of the repository:
 We welcome contributions to improve the portfolio website. Please feel free to fork the repository, make your changes, and open a pull request.
 
 # Reporting Issues
-If you find any bugs or issues, please [open an issue](https://docs.github.com/en/communities/documenting-your-project-with-wikis/adding-or-editing-wiki-pages) on GitHub. We appreciate your help in improving the portfolio website.
+If you find any bugs or issues, please [open an issue](https://github.com/Ningsang-Jabegu/Personal-Portfolio-Site/issues) on GitHub. We appreciate your help in improving the portfolio website.
 
 # Contact
 For any questions or concerns, please reach out to Ningsang Jabegu at ningsanglimbu5203@gmail.com.
