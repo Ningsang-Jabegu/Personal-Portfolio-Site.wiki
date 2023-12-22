@@ -2,7 +2,7 @@
 This repository hosts the code for Ningsang Jabegu’s personal portfolio website, which can be accessed at [https://ningsangjabegu.com.np](https://docs.github.com/en/communities/documenting-your-project-with-wikis/adding-or-editing-wiki-pages).
 
 # About the Portfolio
-[The portfolio showcases Ningsang’s skills, projects, and accomplishments, providing a glimpse into his professional journey](https://github.com/topics/personal-portfolio?l=html)[1](https://github.com/topics/personal-portfolio?l=html). It’s built using modern web technologies and follows best practices for web development.
+The portfolio showcases Ningsang’s skills, projects, and accomplishments, providing a glimpse into his professional journey. It’s built using modern web technologies and follows best practices for web development.
 
 # Repository Structure
 This section describes the main components of the repository:
